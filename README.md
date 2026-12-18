@@ -2,6 +2,8 @@
 
 使用 YOLO 检测白天和夜晚可见光图片、视频中的无人机，输出检测框和置信度。
 
+[模型](models/) · [数据集](datasets/) · [红外模型](https://github.com/FocuZHe/infrared-uav-dataset)
+
 ## 使用的数据集
 
 | 数据来源 | 训练图片 | 数据说明 |
@@ -9,21 +11,21 @@
 | 白天实拍 | 430 张 | [光电数据包](https://github.com/FocuZHe/uav-detection-model-dataset/raw/refs/heads/main/datasets/optical.zip) |
 | 夜晚实拍 | 292 张 | [光电数据包](https://github.com/FocuZHe/uav-detection-model-dataset/raw/refs/heads/main/datasets/optical.zip) |
 | DUT-Anti-UAV | 5,194 张 | [公开无人机数据集](https://github.com/wangdongdut/DUT-Anti-UAV) |
-| 困难负样本 | 1,547 张 | 鸟类、飞机、直升机和气球，使用空标签 |
+| 困难负样本 | 1,547 张 | [困难负样本包](https://github.com/FocuZHe/uav-detection-model-dataset/raw/refs/heads/main/datasets/hard-negatives.zip) · 鸟类、飞机、直升机和气球，使用空标签 |
 
 训练集共 **7,463 张**独立图片。光电包包含 1,078 张实拍图。
 
-[下载困难负样本 ZIP](https://github.com/FocuZHe/uav-detection-model-dataset/raw/refs/heads/main/datasets/hard-negatives.zip) 包含 1,781 张图片和同名 YOLO 空标签，按训练、验证、测试划分为 1,495、144、142 张。包内 `manifest.jsonl` 记录全部 1,847 张的来源及划分。65 张 [FGVC-Aircraft](https://www.robots.ox.ac.uk/~vgg/data/fgvc-aircraft/) 和 1 张气球图仅提供索引。
+困难负样本共 1,847 张。包内提供 1,781 张图片和空标签（训练 1,495 张、验证 144 张、测试 142 张）。另有 65 张 [FGVC-Aircraft](https://www.robots.ox.ac.uk/~vgg/data/fgvc-aircraft/) 图片和 1 张气球图仅在 `manifest.jsonl` 中列出来源。
 
 ## 如何运行
 
-[下载 best.pt](https://github.com/FocuZHe/uav-detection-model-dataset/raw/refs/heads/main/models/best.pt)，将权重和待检测文件放在同一目录，在该目录打开终端并安装依赖。
+[下载 best.pt](https://github.com/FocuZHe/uav-detection-model-dataset/raw/refs/heads/main/models/best.pt)，把它和待检测的图片或视频放在同一文件夹。在这个文件夹打开终端，安装依赖。
 
 ```bash
 python -m pip install ultralytics==8.3.221
 ```
 
-将 `source` 换成自己的文件路径，按需运行图片或视频检测。带框结果保存在 `runs/detect/` 下。
+把 `photo.jpg` 或 `video.mp4` 换成自己的文件名，任选一条命令运行。带框结果保存在 `runs/detect/` 下。
 
 ```bash
 yolo predict model=best.pt source="photo.jpg" imgsz=960 rect=False conf=0.25 iou=0.70 save=True
