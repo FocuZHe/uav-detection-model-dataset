@@ -7,6 +7,7 @@
 - `training.json`：训练参数、环境和初始权重哈希。
 - `evaluation-summary.json` 与 `comparison.json`：测试集规模及与曝光增强基线的对照结果。
 - `../../datasets/user-owned-optical/optical-day-night-confirmed-1078.zip`：确认的白天 660 张、夜晚 418 张自有光电图像和 YOLO 标签。
+- `../../datasets/user-provided-hard-negatives/hard-negatives-user-supplied-939.zip`：939 张用户提供归档中的困难负样本及空标签。
 
 权重和数据包由 Git LFS 存储，检出后运行 `git lfs pull` 下载内容。
 
@@ -24,7 +25,7 @@
 
 - [DUT-Anti-UAV](https://github.com/wangdongdut/DUT-Anti-UAV)
 
-仅记录第三方数据来源，不重新分发其图像。请查阅原项目许可与引用要求。
+仅记录第三方数据来源，不重新分发其图像。困难负样本说明见仓库根目录 `THIRD_PARTY_DATA.md`。请查阅原项目许可与引用要求。
 
 ## 完整说明和校验
 

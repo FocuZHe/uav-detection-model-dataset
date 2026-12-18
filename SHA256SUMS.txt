@@ -4,3 +4,4 @@
 0478689987cfe9b2c17797d3968af09073392f306e596c73a072f7488005ad0a  artifacts/optical-day-night-960-v1/evaluation-summary.json
 cdbc54c0c4b54b9f10bbbc34279f0d5936b6da7b8c5675fe472c117ed85f667d  artifacts/optical-day-night-960-v1/comparison.json
 ddf13275ffd8c5011874a6bbc51c5be79bf9fa1051809a9139e94968ea4cd201  datasets/user-owned-optical/optical-day-night-confirmed-1078.zip
+69b23cefe23e484df3b7e31aa8f6622e6cb19048d87a7e56982e8ee073c9ccea  datasets/user-provided-hard-negatives/hard-negatives-user-supplied-939.zip
