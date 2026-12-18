@@ -1,0 +1,15 @@
+{
+  "total_images": 420,
+  "license_cleared_sources": {
+    "Open Images V7 CC BY 2.0": 254,
+    "IBERBIRDS CC BY 4.0": 21,
+    "Flying Object Dataset MIT": 145
+  },
+  "pending_or_withheld_sources": {
+    "Open Images V7 train attribution audit": 383,
+    "FGVC-Aircraft redistribution rights": 65,
+    "FBD-SV-2024 redistribution rights": 29,
+    "Matterport Balloon image rights": 10
+  },
+  "unknown_origin_samples": 1
+}

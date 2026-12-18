@@ -82,3 +82,5 @@ sudo docker logs --tail 100 task4-serving
 ## 最新光电检测模型
 
 最新光电四源 960 模型、训练数据与测试摘要见 [模型发布说明](artifacts/optical-day-night-960-v1/README.md)。自有白天和夜晚数据集位于 `datasets/user-owned-optical/`。用户提供归档中的已确认困难负样本见 [困难负样本说明](datasets/user-provided-hard-negatives/README.md)。第三方数据来源见 [THIRD_PARTY_DATA.md](THIRD_PARTY_DATA.md)。
+
+已确认再分发条件的公开困难负样本子集见 [第三方困难负样本](datasets/third-party-hard-negatives/README.md)，含 420 张图片、空 YOLO 标签、逐图署名和 SHA-256 清单。
