@@ -1,0 +1,6 @@
+36bd5cd6c54c63d34e65c8e1f27403553ac1e6ac03f172d10c6c6e29f5452f95  artifacts/optical-day-night-960-v1/best.pt
+8ad9567e471219621d939b4858e4bc6fb67dbbc5d354bdda585a6960a349bba5  artifacts/optical-day-night-960-v1/last.pt
+45951b9229decf2b79e8f0dd8d89c4f07d8a4465916d912e89b953505504ea5c  artifacts/optical-day-night-960-v1/training.json
+0478689987cfe9b2c17797d3968af09073392f306e596c73a072f7488005ad0a  artifacts/optical-day-night-960-v1/evaluation-summary.json
+cdbc54c0c4b54b9f10bbbc34279f0d5936b6da7b8c5675fe472c117ed85f667d  artifacts/optical-day-night-960-v1/comparison.json
+ddf13275ffd8c5011874a6bbc51c5be79bf9fa1051809a9139e94968ea4cd201  datasets/user-owned-optical/optical-day-night-confirmed-1078.zip

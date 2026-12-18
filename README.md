@@ -78,3 +78,7 @@ sudo docker logs --tail 100 task4-serving
 ```
 
 需要重新启动时，先确认 0 号 GPU 资源可用。已有容器用 `sudo docker start task4-serving` 启动；容器删除后，可用 `sudo /srv/task4/bin/create-container.sh` 重建，启动并通过冒烟后用 `sudo docker update --restart unless-stopped task4-serving` 恢复自动重启策略。
+
+## 最新光电检测模型
+
+最新光电四源 960 模型、训练数据与测试摘要见 [模型发布说明](artifacts/optical-day-night-960-v1/README.md)。自有白天和夜晚数据集位于 `datasets/user-owned-optical/`。第三方数据来源见 [THIRD_PARTY_DATA.md](THIRD_PARTY_DATA.md)。

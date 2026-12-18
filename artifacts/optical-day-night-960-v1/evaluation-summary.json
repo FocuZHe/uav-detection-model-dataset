@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "test_day": 128,
+    "test_night": 79,
+    "test_dut": 1660,
+    "test_negative": 150,
+    "val_day": 72,
+    "val_night": 44,
+    "val_dut": 2598,
+    "val_negative": 150,
+    "train_day": 430,
+    "train_night": 292,
+    "train_dut": 5194,
+    "train_negative": 1547
+  },
+  "used_validation": 666,
+  "draws": 8185,
+  "pixel_duplicates": [],
+  "negative_confirmed": 1918,
+  "prior": {
+    "test_dut": 1660,
+    "val_dut": 2598,
+    "train_dut": 5194,
+    "train_negative": 1547,
+    "val_negative": 150,
+    "test_negative": 150,
+    "excluded_related_negative": 71
+  }
+}
